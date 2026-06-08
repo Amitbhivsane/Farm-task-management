@@ -3,12 +3,11 @@ from fastapi.middleware.cors import CORSMiddleware
 from routes.Task import route as TaskRoute
 
 app = FastAPI(title="Task Manager")
-
 origins = [
     "http://localhost:5173",
     "http://127.0.0.1:5173",
+    "https://farm-task-management.vercel.app",
 ]
-
 app.add_middleware(
     CORSMiddleware,
     allow_origins=origins,
