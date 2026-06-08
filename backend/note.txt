@@ -1,0 +1,13 @@
+1.
+py -m venv .venv
+2.
+.\.venv\Scripts\Activate.ps
+3.
+pip install "fastapi[standard]"
+4.
+fastapi dev app.py
+5.
+pip install motor
+
+6.
+pip freeze > req.txt
